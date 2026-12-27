@@ -2,6 +2,7 @@ package com.sjp.JWTSecurity.controller;
 
 import com.sjp.JWTSecurity.dto.LoginRequest;
 import com.sjp.JWTSecurity.service.JwtService;
+import org.springframework.context.annotation.Bean;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
@@ -18,6 +19,8 @@ import java.util.Map;
 @RestController
 @RequestMapping("/api/auth")
 public class AuthController {
+
+
     private final AuthenticationManager authenticationManager;
     private final JwtService jwtService;
 
